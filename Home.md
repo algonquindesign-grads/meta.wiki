@@ -1,4 +1,4 @@
-Each grad website has certain restrictions on what files can go where.
+**Each grad website has certain restrictions on what files can go where.**
 
 ## Files on GitHub
 
@@ -21,3 +21,15 @@ These files cannot go into the GitHub repositories.
 While working on teams, these files should likely be shared in Dropbox.
 
 When launching the website, these types of files will be uploaded to our CDN: Amazon S3.
+
+---
+
+## Amazon S3 (Simple Storage Service)
+
+For deploying & uploading images & binary assets related to the grad websites.
+
+Use Cyberduck for uploading: <http://cyberduck.io/>
+
+- *Server*: `grads.images.algonquindesign.ca.s3.amazonaws.com`
+
+**Ask @thomasjbradley for credentials.**
