@@ -1,6 +1,6 @@
 Each grad website has certain restrictions on what files can go where.
 
-## On GitHub
+## Files on GitHub
 
 These files are allowed in the GitHub repositories.
 
@@ -8,7 +8,7 @@ These files are allowed in the GitHub repositories.
 - SVGs, favicons.ico
 - Text, Markdown, README
 
-## Not on GitHub
+## Files not on GitHub
 
 These files cannot go into the GitHub repositories.
 
